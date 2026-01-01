@@ -1,0 +1,149 @@
+{
+  "login": {
+    "emailAlreadyExists": "Un compte avec cet e-mail existe déjà",
+    "phoneAlreadyExists": "Ce numéro de téléphone est déjà enregistré",
+    "invalidRole": "Rôle spécifié invalide",
+    "aUserExists": "Un utilisateur avec cet e-mail ou téléphone existe déjà",
+    "noAccountFound": "Aucun compte trouvé avec cet e-mail",
+    "incorrectPassword": "Mot de passe incorrect",
+    "isNotDefinedInEnv": "n'est pas défini dans les variables d'environnement",
+    "invalidOrExpiredRefreshToken": "Jeton invalide ou expiré",
+    "emailIsVerified": "L'e-mail est déjà vérifié",
+    "verifyYourEmail": "Vérifiez votre e-mail",
+    "userNotFound": "Utilisateur non trouvé",
+    "failedToLogout": "Échec de la déconnexion",
+    "currentPasswordIncorrect": "Le mot de passe actuel est incorrect",
+    "registered": "Utilisateur enregistré avec succès",
+    "successful": "Connexion réussie",
+    "invalidCredentials": "Identifiants invalides",
+    "notAuthenticated": "Utilisateur non authentifié",
+    "successfulLogout": "Déconnexion réussie",
+    "tokenRefreshed": "Jeton actualisé avec succès",
+    "failedToRefreshToken": "Échec de l'actualisation du jeton",
+    "passwordResetEmailSent": "E-mail de réinitialisation du mot de passe envoyé",
+    "userRetrieved": "Utilisateur récupéré avec succès",
+    "failedToProcessForgotPassword": "Échec du traitement de la demande de réinitialisation du mot de passe",
+    "successfulPasswordReset": "Réinitialisation du mot de passe réussie",
+    "failedToResetPassword": "Échec de la réinitialisation du mot de passe",
+    "emailVerified": "E-mail vérifié avec succès",
+    "failedToVerifyEmail": "Échec de la vérification de l'e-mail",
+    "failedToResendVerificationEmail": "Échec de l'envoi du nouvel e-mail de vérification",
+    "verificationEmailResent": "E-mail de vérification renvoyé",
+    "successfulPasswordChange": "Mot de passe modifié avec succès",
+    "failedToChangePassword": "Échec de la modification du mot de passe",
+    "failedToGetUser": "Échec de la récupération de l'utilisateur actuel"
+  },
+  "car": {
+    "listFetched": "Liste des voitures récupérée avec succès",
+    "failedToFetchCars": "Échec de la récupération des voitures",
+    "availabilityAdded": "Disponibilité de la voiture ajoutée avec succès",
+    "failedToAddAvailability": "Échec de l'ajout de la disponibilité de la voiture",
+    "availabilityNotFound": "Disponibilité de la voiture introuvable",
+    "failedToFetchAvailability": "Échec de la récupération de la disponibilité de la voiture",
+    "added": "Voiture ajoutée avec succès",
+    "failedToAdd": "Échec de l'ajout de la voiture",
+    "updated": "Voiture mise à jour avec succès",
+    "failedToUpdate": "Échec de la mise à jour de la voiture",
+    "deleted": "Voiture supprimée avec succès",
+    "failedToDelete": "Échec de la suppression de la voiture",
+    "notFound": "Voiture introuvable",
+    "searchResults": "Résultats de la recherche",
+    "searchFailed": "Échec de la recherche de voitures"
+  },
+  "brand": {
+    "added": "Marque ajoutée avec succès",
+    "failedToAdd": "Échec de l'ajout de la marque",
+    "alreadyExists": "Une marque avec ce nom existe déjà",
+    "notFound": "Marque introuvable",
+    "failedToFetch": "Échec de la récupération de la marque",
+    "failedToUpdate": "Échec de la mise à jour de la marque",
+    "failedToDelete": "Échec de la suppression de la marque",
+    "hasAssociatedCars": "Impossible de supprimer une marque associée à des voitures"
+  },
+  "common": {
+    "click": "Cliquer",
+    "here": "ici"
+  },
+  "validation": {
+    "brand": {
+      "name": {
+        "required": "Le nom de la marque est requis",
+        "length": "Le nom de la marque doit contenir entre 2 et 50 caractères"
+      },
+      "id": {
+        "invalid": "ID de marque invalide"
+      }
+    },
+    "car": {
+      "id": {
+        "invalid": "ID de voiture invalide"
+      },
+      "name": {
+        "required": "Le nom de la voiture est requis"
+      },
+      "price": {
+        "invalid": "Prix invalide"
+      },
+      "startDate": {
+        "invalid": "Date de début invalide"
+      },
+      "endDate": {
+        "invalid": "Date de fin invalide"
+      },
+      "dates": {
+        "invalidOrder": "La date de début doit être antérieure à la date de fin"
+      }
+    },
+    "location": {
+      "id": {
+        "invalid": "ID de lieu invalide"
+      }
+    },
+    "name": {
+      "required": "Le nom est requis"
+    },
+    "query": {
+      "required": "La requête de recherche est requise"
+    },
+    "common": {
+      "validationFailed": "La validation a échoué",
+      "loginValidationFailed": "La validation de la connexion a échoué"
+    },
+    "fullName": {
+      "required": "Le nom complet est requis",
+      "length": "Le nom doit contenir entre 2 et 50 caractères",
+      "invalidCharacters": "Le nom ne peut contenir que des lettres, des espaces, des tirets et des apostrophes"
+    },
+    "email": {
+      "required": "L'e-mail est requis",
+      "invalid": "Veuillez fournir un e-mail valide"
+    },
+    "password": {
+      "required": "Le mot de passe est requis",
+      "minLength": "Le mot de passe doit contenir au moins {{min}} caractères",
+      "strength": "Le mot de passe doit contenir au moins une lettre majuscule, une lettre minuscule et un chiffre",
+      "currentRequired": "Le mot de passe actuel est requis",
+      "newRequired": "Le nouveau mot de passe est requis",
+      "sameAsOld": "Le nouveau mot de passe doit être différent du mot de passe actuel"
+    },
+    "country": {
+      "required": "Le pays est requis",
+      "string": "Le pays doit être une chaîne de caractères",
+      "length": "Le nom du pays doit contenir entre 2 et 56 caractères"
+    },
+    "phone": {
+      "required": "Le numéro de téléphone est requis",
+      "invalidIndian": "Veuillez fournir un numéro de mobile indien valide"
+    },
+    "role": {
+      "invalid": "Rôle spécifié invalide"
+    },
+    "token": {
+      "refreshRequired": "Le jeton d'actualisation est requis",
+      "refreshInvalid": "Format de jeton d'actualisation invalide",
+      "resetRequired": "Le jeton de réinitialisation est requis",
+      "verificationRequired": "Le jeton de vérification est requis",
+      "verificationInvalid": "Jeton de vérification invalide"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "login": {
+    "emailAlreadyExists": "มีบัญชีที่ใช้ อีเมล นี้อยู่แล้ว",
+    "phoneAlreadyExists": "หมายเลขโทรศัพท์นี้ได้ลงทะเบียนไว้แล้ว",
+    "invalidRole": "กำหนดบทบาทไม่ถูกต้อง",
+    "aUserExists": "มีผู้ใช้ที่ใช้ อีเมล หรือโทรศัพท์นี้อยู่แล้ว",
+    "noAccountFound": "ไม่พบบัญชีที่ใช้ อีเมล นี้",
+    "incorrectPassword": "รหัสผ่านไม่ถูกต้อง",
+    "isNotDefinedInEnv": "ไม่ได้กำหนดไว้ในตัวแปรสภาพแวดล้อม",
+    "invalidOrExpiredRefreshToken": "โทเคนไม่ถูกต้องหรือหมดอายุ",
+    "emailIsVerified": "ยืนยันอีเมลแล้ว",
+    "verifyYourEmail": "ยืนยันอีเมลของคุณ",
+    "userNotFound": "ไม่พบผู้ใช้",
+    "failedToLogout": "ออกจากระบบไม่สำเร็จ",
+    "currentPasswordIncorrect": "รหัสผ่านปัจจุบันไม่ถูกต้อง",
+    "registered": "ลงทะเบียนผู้ใช้สำเร็จ",
+    "successful": "เข้าสู่ระบบสำเร็จ",
+    "invalidCredentials": "ข้อมูลรับรองไม่ถูกต้อง",
+    "notAuthenticated": "ผู้ใช้ยังไม่ได้รับการยืนยันตัวตน",
+    "successfulLogout": "ออกจากระบบสำเร็จ",
+    "tokenRefreshed": "รีเฟรชโทเคนสำเร็จ",
+    "failedToRefreshToken": "รีเฟรชโทเคนไม่สำเร็จ",
+    "passwordResetEmailSent": "ส่งอีเมลสำหรับรีเซ็ตรหัสผ่านแล้ว",
+    "userRetrieved": "ดึงข้อมูลผู้ใช้สำเร็จ",
+    "failedToProcessForgotPassword": "ไม่สามารถดำเนินการคำขอรีเซ็ตรหัสผ่านได้",
+    "successfulPasswordReset": "รีเซ็ตรหัสผ่านสำเร็จ",
+    "failedToResetPassword": "รีเซ็ตรหัสผ่านไม่สำเร็จ",
+    "emailVerified": "ยืนยันอีเมลสำเร็จ",
+    "failedToVerifyEmail": "ยืนยันอีเมลไม่สำเร็จ",
+    "failedToResendVerificationEmail": "ส่งอีเมลยืนยันซ้ำไม่สำเร็จ",
+    "verificationEmailResent": "ส่งอีเมลยืนยันซ้ำแล้ว",
+    "successfulPasswordChange": "เปลี่ยนรหัสผ่านสำเร็จ",
+    "failedToChangePassword": "เปลี่ยนรหัสผ่านไม่สำเร็จ",
+    "failedToGetUser": "ไม่สามารถดึงข้อมูลผู้ใช้ปัจจุบันได้"
+  },
+  "car": {
+    "listFetched": "ดึงรายการรถสำเร็จ",
+    "failedToFetchCars": "ดึงข้อมูลรถไม่สำเร็จ",
+    "availabilityAdded": "เพิ่มช่วงเวลาที่รถว่างสำเร็จ",
+    "failedToAddAvailability": "เพิ่มช่วงเวลาที่รถว่างไม่สำเร็จ",
+    "availabilityNotFound": "ไม่พบช่วงเวลาที่รถว่าง",
+    "failedToFetchAvailability": "ดึงข้อมูลช่วงเวลาที่รถว่างไม่สำเร็จ",
+    "added": "เพิ่มรถสำเร็จ",
+    "failedToAdd": "เพิ่มรถไม่สำเร็จ",
+    "updated": "อัปเดตรถสำเร็จ",
+    "failedToUpdate": "อัปเดตรถไม่สำเร็จ",
+    "deleted": "ลบรถสำเร็จ",
+    "failedToDelete": "ลบรถไม่สำเร็จ",
+    "notFound": "ไม่พบรถ",
+    "searchResults": "ผลการค้นหา",
+    "searchFailed": "ค้นหารถไม่สำเร็จ"
+  },
+  "brand": {
+    "added": "เพิ่มยี่ห้อรถสำเร็จ",
+    "failedToAdd": "เพิ่มยี่ห้อรถไม่สำเร็จ",
+    "alreadyExists": "มียี่ห้อรถชื่อนี้อยู่แล้ว",
+    "notFound": "ไม่พบยี่ห้อรถ",
+    "failedToFetch": "ดึงข้อมูลยี่ห้อรถไม่สำเร็จ",
+    "failedToUpdate": "อัปเดตยี่ห้อรถไม่สำเร็จ",
+    "failedToDelete": "ลบยี่ห้อรถไม่สำเร็จ",
+    "hasAssociatedCars": "ไม่สามารถลบยี่ห้อรถที่มีรถเชื่อมโยงอยู่ได้"
+  },
+  "common": {
+    "click": "คลิก",
+    "here": "ที่นี่"
+  },
+  "validation": {
+    "brand": {
+      "name": {
+        "required": "ต้องระบุชื่อยี่ห้อ",
+        "length": "ชื่อยี่ห้อต้องมีความยาวระหว่าง 2 ถึง 50 ตัวอักษร"
+      },
+      "id": {
+        "invalid": "รหัสยี่ห้อไม่ถูกต้อง"
+      }
+    },
+    "car": {
+      "id": {
+        "invalid": "รหัสรถไม่ถูกต้อง"
+      },
+      "name": {
+        "required": "ต้องระบุชื่อรถ"
+      },
+      "price": {
+        "invalid": "ราคาไม่ถูกต้อง"
+      },
+      "startDate": {
+        "invalid": "วันที่เริ่มต้นไม่ถูกต้อง"
+      },
+      "endDate": {
+        "invalid": "วันที่สิ้นสุดไม่ถูกต้อง"
+      },
+      "dates": {
+        "invalidOrder": "วันที่เริ่มต้นต้องอยู่ก่อนวันที่สิ้นสุด"
+      }
+    },
+    "location": {
+      "id": {
+        "invalid": "รหัสสถานที่ไม่ถูกต้อง"
+      }
+    },
+    "name": {
+      "required": "ต้องระบุชื่อ"
+    },
+    "query": {
+      "required": "ต้องระบุคำค้นหา"
+    },
+    "common": {
+      "validationFailed": "การตรวจสอบความถูกต้องล้มเหลว",
+      "loginValidationFailed": "การตรวจสอบความถูกต้องของการเข้าสู่ระบบล้มเหลว"
+    },
+    "fullName": {
+      "required": "ต้องระบุชื่อ–นามสกุล",
+      "length": "ชื่อต้องมีความยาวระหว่าง 2 ถึง 50 ตัวอักษร",
+      "invalidCharacters": "ชื่อสามารถมีได้เฉพาะตัวอักษร เว้นวรรค ขีดกลาง และอโพสโทรฟีเท่านั้น"
+    },
+    "email": {
+      "required": "ต้องระบุอีเมล",
+      "invalid": "โปรดระบุอีเมลที่ถูกต้อง"
+    },
+    "password": {
+      "required": "ต้องระบุรหัสผ่าน",
+      "minLength": "รหัสผ่านต้องมีความยาวอย่างน้อย {{min}} ตัวอักษร",
+      "strength": "รหัสผ่านต้องมีตัวอักษรตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก และตัวเลขอย่างน้อยอย่างละหนึ่งตัว",
+      "currentRequired": "ต้องระบุรหัสผ่านปัจจุบัน",
+      "newRequired": "ต้องระบุรหัสผ่านใหม่",
+      "sameAsOld": "รหัสผ่านใหม่ต้องแตกต่างจากรหัสผ่านปัจจุบัน"
+    },
+    "country": {
+      "required": "ต้องระบุประเทศ",
+      "string": "ชื่อประเทศต้องเป็นสตริง",
+      "length": "ชื่อประเทศต้องมีความยาวระหว่าง 2 ถึง 56 ตัวอักษร"
+    },
+    "phone": {
+      "required": "ต้องระบุหมายเลขโทรศัพท์",
+      "invalidIndian": "โปรดระบุหมายเลขโทรศัพท์มือถืออินเดียที่ถูกต้อง"
+    },
+    "role": {
+      "invalid": "กำหนดบทบาทไม่ถูกต้อง"
+    },
+    "token": {
+      "refreshRequired": "ต้องระบุรีเฟรชโทเคน",
+      "refreshInvalid": "รูปแบบรีเฟรชโทเคนไม่ถูกต้อง",
+      "resetRequired": "ต้องระบุโทเคนสำหรับรีเซ็ต",
+      "verificationRequired": "ต้องระบุโทเคนสำหรับยืนยัน",
+      "verificationInvalid": "โทเคนสำหรับยืนยันไม่ถูกต้อง"
+    }
+  }
+}

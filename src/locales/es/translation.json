@@ -1,0 +1,149 @@
+{
+  "login": {
+    "emailAlreadyExists": "Ya existe una cuenta con este correo electrónico",
+    "phoneAlreadyExists": "Este número de teléfono ya está registrado",
+    "invalidRole": "Rol especificado no válido",
+    "aUserExists": "Ya existe un usuario con este correo electrónico o teléfono",
+    "noAccountFound": "No se encontró ninguna cuenta con este correo electrónico",
+    "incorrectPassword": "Contraseña incorrecta",
+    "isNotDefinedInEnv": "no está definido en las variables de entorno",
+    "invalidOrExpiredRefreshToken": "Token no válido o caducado",
+    "emailIsVerified": "El correo electrónico ya está verificado",
+    "verifyYourEmail": "Verifica tu correo electrónico",
+    "userNotFound": "Usuario no encontrado",
+    "failedToLogout": "Error al cerrar sesión",
+    "currentPasswordIncorrect": "La contraseña actual es incorrecta",
+    "registered": "Usuario registrado correctamente",
+    "successful": "Inicio de sesión exitoso",
+    "invalidCredentials": "Credenciales no válidas",
+    "notAuthenticated": "Usuario no autenticado",
+    "successfulLogout": "Cierre de sesión exitoso",
+    "tokenRefreshed": "Token renovado correctamente",
+    "failedToRefreshToken": "Error al renovar el token",
+    "passwordResetEmailSent": "Correo de restablecimiento de contraseña enviado",
+    "userRetrieved": "Usuario obtenido correctamente",
+    "failedToProcessForgotPassword": "Error al procesar la solicitud de restablecimiento de contraseña",
+    "successfulPasswordReset": "Contraseña restablecida correctamente",
+    "failedToResetPassword": "Error al restablecer la contraseña",
+    "emailVerified": "Correo electrónico verificado correctamente",
+    "failedToVerifyEmail": "Error al verificar el correo electrónico",
+    "failedToResendVerificationEmail": "Error al reenviar el correo de verificación",
+    "verificationEmailResent": "Correo de verificación reenviado",
+    "successfulPasswordChange": "Contraseña cambiada correctamente",
+    "failedToChangePassword": "Error al cambiar la contraseña",
+    "failedToGetUser": "Error al obtener el usuario actual"
+  },
+  "car": {
+    "listFetched": "Lista de coches obtenida correctamente",
+    "failedToFetchCars": "Error al obtener los coches",
+    "availabilityAdded": "Disponibilidad del coche agregada correctamente",
+    "failedToAddAvailability": "Error al agregar la disponibilidad del coche",
+    "availabilityNotFound": "Disponibilidad del coche no encontrada",
+    "failedToFetchAvailability": "Error al obtener la disponibilidad del coche",
+    "added": "Coche agregado correctamente",
+    "failedToAdd": "Error al agregar el coche",
+    "updated": "Coche actualizado correctamente",
+    "failedToUpdate": "Error al actualizar el coche",
+    "deleted": "Coche eliminado correctamente",
+    "failedToDelete": "Error al eliminar el coche",
+    "notFound": "Coche no encontrado",
+    "searchResults": "Resultados de la búsqueda",
+    "searchFailed": "Error al buscar coches"
+  },
+  "brand": {
+    "added": "Marca agregada correctamente",
+    "failedToAdd": "Error al agregar la marca",
+    "alreadyExists": "Ya existe una marca con este nombre",
+    "notFound": "Marca no encontrada",
+    "failedToFetch": "Error al obtener la marca",
+    "failedToUpdate": "Error al actualizar la marca",
+    "failedToDelete": "Error al eliminar la marca",
+    "hasAssociatedCars": "No se puede eliminar una marca con coches asociados"
+  },
+  "common": {
+    "click": "Clic",
+    "here": "aquí"
+  },
+  "validation": {
+    "brand": {
+      "name": {
+        "required": "El nombre de la marca es obligatorio",
+        "length": "El nombre de la marca debe tener entre 2 y 50 caracteres"
+      },
+      "id": {
+        "invalid": "ID de marca no válida"
+      }
+    },
+    "car": {
+      "id": {
+        "invalid": "ID de coche no válida"
+      },
+      "name": {
+        "required": "El nombre del coche es obligatorio"
+      },
+      "price": {
+        "invalid": "Precio no válido"
+      },
+      "startDate": {
+        "invalid": "Fecha de inicio no válida"
+      },
+      "endDate": {
+        "invalid": "Fecha de fin no válida"
+      },
+      "dates": {
+        "invalidOrder": "La fecha de inicio debe ser anterior a la fecha de fin"
+      }
+    },
+    "location": {
+      "id": {
+        "invalid": "ID de ubicación no válida"
+      }
+    },
+    "name": {
+      "required": "El nombre es obligatorio"
+    },
+    "query": {
+      "required": "La consulta de búsqueda es obligatoria"
+    },
+    "common": {
+      "validationFailed": "La validación ha fallado",
+      "loginValidationFailed": "La validación de inicio de sesión ha fallado"
+    },
+    "fullName": {
+      "required": "El nombre completo es obligatorio",
+      "length": "El nombre debe tener entre 2 y 50 caracteres",
+      "invalidCharacters": "El nombre solo puede contener letras, espacios, guiones y apóstrofes"
+    },
+    "email": {
+      "required": "El correo electrónico es obligatorio",
+      "invalid": "Por favor, proporciona un correo electrónico válido"
+    },
+    "password": {
+      "required": "La contraseña es obligatoria",
+      "minLength": "La contraseña debe tener al menos {{min}} caracteres",
+      "strength": "La contraseña debe contener al menos una letra mayúscula, una letra minúscula y un número",
+      "currentRequired": "La contraseña actual es obligatoria",
+      "newRequired": "La nueva contraseña es obligatoria",
+      "sameAsOld": "La nueva contraseña debe ser diferente de la contraseña actual"
+    },
+    "country": {
+      "required": "El país es obligatorio",
+      "string": "El país debe ser una cadena de texto",
+      "length": "El nombre del país debe tener entre 2 y 56 caracteres"
+    },
+    "phone": {
+      "required": "El número de teléfono es obligatorio",
+      "invalidIndian": "Por favor, proporciona un número de móvil indio válido"
+    },
+    "role": {
+      "invalid": "Rol especificado no válido"
+    },
+    "token": {
+      "refreshRequired": "El token de actualización es obligatorio",
+      "refreshInvalid": "Formato de token de actualización no válido",
+      "resetRequired": "El token de restablecimiento es obligatorio",
+      "verificationRequired": "El token de verificación es obligatorio",
+      "verificationInvalid": "Token de verificación no válido"
+    }
+  }
+}

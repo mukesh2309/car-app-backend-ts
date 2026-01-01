@@ -1,0 +1,149 @@
+{
+  "login": {
+    "emailAlreadyExists": "An account with this email already exists",
+    "phoneAlreadyExists": "This phone number is already registered'",
+    "invalidRole": "Invalid role specified",
+    "aUserExists": "A user with this email or phone already exists",
+    "noAccountFound": "No account found with this email",
+    "incorrectPassword": "Incorrect password",
+    "isNotDefinedInEnv": "is not defined in environment variables",
+    "invalidOrExpiredRefreshToken": "Invalid or expired token",
+    "emailIsVerified": "Email is already verified",
+    "verifyYourEmail": "Verify Your Email",
+    "userNotFound": "User not found",
+    "failedToLogout": "Failed to logout",
+    "currentPasswordIncorrect": "Current password is incorrect",
+    "registered": "User registered successfully",
+    "successful": "Login successful",
+    "invalidCredentials": "Invalid credentials",
+    "notAuthenticated": "User not authenticated",
+    "successfulLogout": "Successfully logged out",
+    "tokenRefreshed": "Token refreshed successfully",
+    "failedToRefreshToken": "Failed to refresh token",
+    "passwordResetEmailSent": "Password reset email sent",
+    "userRetrieved": "User retrieved successfully",
+    "failedToProcessForgotPassword": "Failed to process forgot password request",
+    "successfulPasswordReset": "Password reset successful",
+    "failedToResetPassword": "Failed to reset password",
+    "emailVerified": "Email verified successfully",
+    "failedToVerifyEmail": "Failed to verify email",
+    "failedToResendVerificationEmail": "Failed to resend verification email",
+    "verificationEmailResent": "Verification email resent",
+    "successfulPasswordChange": "Password changed successfully",
+    "failedToChangePassword": "Failed to change password",
+    "failedToGetUser": "Failed to get current user"
+  },
+  "car": {
+    "listFetched": "Cars list retrieved successfully",
+    "failedToFetchCars": "Failed to fetch cars",
+    "availabilityAdded": "Car availability added successfully",
+    "failedToAddAvailability": "Failed to add car availability",
+    "availabilityNotFound": "Car availability not found",
+    "failedToFetchAvailability": "Failed to fetch car availability",
+    "added": "Car added successfully",
+    "failedToAdd": "Failed to add car",
+    "updated": "Car updated successfully",
+    "failedToUpdate": "Failed to update car",
+    "deleted": "Car deleted successfully",
+    "failedToDelete": "Failed to delete car",
+    "notFound": "Car not found",
+    "searchResults": "Search results",
+    "searchFailed": "Failed to search cars"
+  },
+  "brand": {
+    "added": "Brand added successfully",
+    "failedToAdd": "Failed to add brand",
+    "alreadyExists": "Brand with this name already exists",
+    "notFound": "Brand not found",
+    "failedToFetch": "Failed to fetch brand",
+    "failedToUpdate": "Failed to update brand",
+    "failedToDelete": "Failed to delete brand",
+    "hasAssociatedCars": "Cannot delete brand with associated cars"
+  },
+  "common": {
+    "click": "Click",
+    "here": "here"
+  },
+  "validation": {
+    "brand": {
+      "name": {
+        "required": "Brand name is required",
+        "length": "Brand name must be between 2 and 50 characters"
+      },
+      "id": {
+        "invalid": "Invalid brand ID"
+      }
+    },
+    "car": {
+      "id": {
+        "invalid": "Invalid car ID"
+      },
+      "name": {
+        "required": "Car name is required"
+      },
+      "price": {
+        "invalid": "Invalid price"
+      },
+      "startDate": {
+        "invalid": "Invalid start date"
+      },
+      "endDate": {
+        "invalid": "Invalid end date"
+      },
+      "dates": {
+        "invalidOrder": "Start date must be before end date"
+      }
+    },
+    "location": {
+      "id": {
+        "invalid": "Invalid location ID"
+      }
+    },
+    "name": {
+      "required": "Name is required"
+    },
+    "query": {
+      "required": "Search query is required"
+    },
+    "common": {
+      "validationFailed": "Validation failed",
+      "loginValidationFailed": "Login validation failed"
+    },
+    "fullName": {
+      "required": "Full name is required",
+      "length": "Name must be between 2-50 characters",
+      "invalidCharacters": "Name can only contain letters, spaces, hyphens, and apostrophes"
+    },
+    "email": {
+      "required": "Email is required",
+      "invalid": "Please provide a valid email"
+    },
+    "password": {
+      "required": "Password is required",
+      "minLength": "Password must be at least {{min}} characters",
+      "strength": "Password must contain at least one uppercase letter, one lowercase letter, and one number",
+      "currentRequired": "Current password is required",
+      "newRequired": "New password is required",
+      "sameAsOld": "New password must be different from current password"
+    },
+    "country": {
+      "required": "Country is required",
+      "string": "Country must be a string",
+      "length": "Country name must be between 2-56 characters"
+    },
+    "phone": {
+      "required": "Phone number is required",
+      "invalidIndian": "Please provide a valid Indian mobile number"
+    },
+    "role": {
+      "invalid": "Invalid role specified"
+    },
+    "token": {
+      "refreshRequired": "Refresh token is required",
+      "refreshInvalid": "Invalid refresh token format",
+      "resetRequired": "Reset token is required",
+      "verificationRequired": "Verification token is required",
+      "verificationInvalid": "Invalid verification token"
+    }
+  }
+}

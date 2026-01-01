@@ -1,0 +1,246 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../src/generated/prisma-client"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  USER
+  VENDOR
+  ADMIN
+}
+
+enum PaymentStatus {
+  PENDING
+  PAID
+  FAILED
+  CANCELLED
+  REFUNDED
+}
+
+enum BookingStatus {
+  RESERVED
+  CONFIRMED
+  ONGOING
+  COMPLETED
+  CANCELLED
+  NO_SHOW
+}
+
+enum PaymentMethod {
+  CARD
+  CASH
+  UPI
+  WALLET
+  NETBANKING
+}
+
+enum MessageStatus {
+  SENT
+  DELIVERED
+  READ
+  FAILED
+}
+
+enum MessageType {
+  SENT
+  RECEIVED
+  SYSTEM
+  INFO
+  ERROR
+  REPLY
+}
+
+enum MessageMethod {
+  TEXT
+  IMAGE
+  VIDEO
+  SYSTEM
+}
+
+model User {
+  id                       String         @id @default(uuid())
+  fullName                 String
+  email                    String         @unique
+  password                 String
+  country                  String
+  role                     UserRole       @default(USER)
+  phone                    String
+  isEmailVerified          Boolean        @default(false)
+  emailVerificationToken   String?
+  emailVerificationExpires DateTime?
+  resetToken               String?
+  resetTokenExpires        DateTime?
+  lastPasswordReset        DateTime?
+  lastLogin                DateTime?
+  loginAttempts            Int            @default(0)
+  accountLockedUntil       DateTime?
+  twoFactorEnabled         Boolean        @default(false)
+  twoFactorSecret          String?
+  profileImage             String?
+  status                   UserStatus     @default(ACTIVE)
+  createdAt                DateTime       @default(now())
+  updatedAt                DateTime       @updatedAt
+  cars                     Car[]
+  reviews                  Review[]
+  bookings                 Booking[]
+  notifications            Notification[]
+  userConversations        Conversation[] @relation("UserConversations")
+  sellerConversations      Conversation[] @relation("ReceiverConversations")
+  receivedMessages         Message[]      @relation("ReceiverMessages")
+  sentMessages             Message[]      @relation("UserMessages")
+  refreshTokens            RefreshToken[]
+}
+
+model RefreshToken {
+  id        String   @id @default(cuid())
+  token     String   @unique
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([userId])
+}
+
+enum UserStatus {
+  ACTIVE
+  INACTIVE
+  SUSPENDED
+}
+
+model Brand {
+  id    String @id @default(uuid())
+  name  String @unique
+  media Json?
+  cars  Car[]
+}
+
+model Car {
+  id              String            @id @default(uuid())
+  name            String
+  subInfo         String
+  features        Json
+  ownerId         String            @default(uuid())
+  owner           User              @relation(fields: [ownerId], references: [id])
+  brand           Brand             @relation(fields: [brandId], references: [id])
+  brandId         String            @default(uuid())
+  price           Float             @default(0.0)
+  media           Json
+  locationId      String            @default(uuid())
+  location        Location          @relation(fields: [locationId], references: [id])
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+  reviews         Review[]
+  carAvailability CarAvailability[]
+  notifications   Notification[]
+  messages        Message[]
+  bookings        Booking[]
+}
+
+model CarAvailability {
+  id        String   @id @default(uuid())
+  carId     String   @default(uuid())
+  car       Car      @relation(fields: [carId], references: [id])
+  startDate DateTime
+  endDate   DateTime
+}
+
+model Location {
+  id        String @id @default(uuid())
+  city      String
+  state     String
+  country   String
+  latitude  Float
+  longitude Float
+  cars      Car[]
+}
+
+model Review {
+  id        String   @id @default(uuid())
+  userId    String   @default(uuid())
+  user      User     @relation(fields: [userId], references: [id])
+  carId     String   @default(uuid())
+  car       Car      @relation(fields: [carId], references: [id])
+  rating    Float
+  comment   String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Booking {
+  id            String        @id @default(uuid())
+  userId        String        @default(uuid())
+  user          User          @relation(fields: [userId], references: [id])
+  carId         String        @default(uuid())
+  car           Car           @relation(fields: [carId], references: [id])
+  pickupDate    DateTime
+  dropoffDate   DateTime
+  withDriver    Boolean       @default(false)
+  totalPrice    Float
+  name          String?
+  email         String?
+  phone         String?
+  paymentStatus PaymentStatus
+  bookingStatus BookingStatus
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+}
+
+model Payment {
+  id            String        @id @default(uuid())
+  bookingId     String        @default(uuid())
+  paymentMethod PaymentMethod
+  bookingStatus BookingStatus
+  paymentDate   DateTime
+  amount        Float
+  createdAt     DateTime      @default(now())
+}
+
+model Notification {
+  id               String   @id @default(uuid())
+  userId           String   @default(uuid())
+  user             User     @relation(fields: [userId], references: [id])
+  carId            String   @default(uuid())
+  car              Car      @relation(fields: [carId], references: [id])
+  notificationType String
+  message          String
+  status           String   @default("unread")
+  isImportant      Boolean  @default(false)
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+}
+
+model Conversation {
+  id         String    @id @default(uuid())
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+  messages   Message[]
+  senderId   String
+  sender     User      @relation("UserConversations", fields: [senderId], references: [id])
+  receiverId String
+  receiver   User      @relation("ReceiverConversations", fields: [receiverId], references: [id])
+}
+
+model Message {
+  id             String        @id @default(uuid())
+  messageText    String
+  status         MessageStatus @default(SENT)
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  readAt         DateTime?
+  messageType    MessageType
+  isImportant    Boolean       @default(false)
+  messageMethod  MessageMethod
+  senderId       String
+  sender         User          @relation("UserMessages", fields: [senderId], references: [id])
+  receiverId     String
+  receiver       User          @relation("ReceiverMessages", fields: [receiverId], references: [id])
+  conversationId String
+  conversation   Conversation  @relation(fields: [conversationId], references: [id])
+  car            Car?          @relation(fields: [carId], references: [id])
+  carId          String?
+}
